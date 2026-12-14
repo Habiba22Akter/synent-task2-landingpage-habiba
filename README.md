@@ -49,7 +49,8 @@ synent-task2-landingpage-habiba/
 
 1. Clone this repository.
 
-   git clone YOUR_REPOSITORY_URL
+   <!-- git clone YOUR_REPOSITORY_URL -->
+   git clone https://github.com/Habiba22Akter/synent-task2-landingpage-habiba.git
 
 2. Open the project folder in VS Code.
 
@@ -69,17 +70,17 @@ The website supports:
 
 ## Live Demo
 
-Add your deployed website link here.
+Deployed website link:
 
 ## GitHub Repository
 
-Add your GitHub repository link here.
+GitHub repository link: https://github.com/Habiba22Akter/synent-task2-landingpage-habiba
 
 ## Author
 
 Habiba Akter
 
-Full Stack Learner & Builder
+Full Stack Developer
 
 Information and Communication Engineering Graduate
 Noakhali Science and Technology University (NSTU)
