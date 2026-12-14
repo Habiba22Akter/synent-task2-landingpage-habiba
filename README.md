@@ -70,7 +70,7 @@ The website supports:
 
 ## Live Demo
 
-Deployed website link:
+Deployed website link: https://habiba22akter.github.io/synent-task2-landingpage-habiba/
 
 ## GitHub Repository
 
